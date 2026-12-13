@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Torchnotes Team</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap">
+<style>
+/* Layout: one readable column; role cards in a row that stacks on phones; quotes as call-out blocks. */
+:root{
+  --bg:#f6f4f1; --panel:#ffffff; --fg:#1c2330; --muted:#5d6675; --line:#e3ded7;
+  --torch:#e2601b; --torch-soft:#fde9dc; --navy:#1e2a3a; --green:#2f7a4b; --green-soft:#e2f2e7;
+  --display:"Space Grotesk",system-ui,sans-serif; --body:"Inter",system-ui,sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#12161d; --panel:#1a2029; --fg:#e8eaee; --muted:#a2aab7; --line:#2b323d;
+  --torch:#ff8a4a; --torch-soft:#3a2418; --navy:#cfd8e6; --green:#6cc38f; --green-soft:#183326; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#12161d; --panel:#1a2029; --fg:#e8eaee; --muted:#a2aab7; --line:#2b323d;
+  --torch:#ff8a4a; --torch-soft:#3a2418; --navy:#cfd8e6; --green:#6cc38f; --green-soft:#183326; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font:15px/1.55 var(--body);margin:0}
+.wrap{max-width:860px;margin:0 auto;padding-block:28px 56px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:grid;gap:22px}
+h1,h2,h3{font-family:var(--display);color:var(--navy);margin:0;text-wrap:balance}
+h1{font-size:30px;letter-spacing:-.01em}
+h2{font-size:19px;margin-bottom:10px}
+h3{font-size:16px}
+.meta{color:var(--muted);margin-top:4px}
+.eyebrow{font:600 11px/1 var(--body);letter-spacing:.12em;text-transform:uppercase;color:var(--torch)}
+section{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+ul{margin:0;padding-left:18px;display:grid;gap:6px}
+li{min-width:0}
+.check{list-style:none;padding:0}
+.check li{display:flex;gap:10px;align-items:flex-start}
+.box{flex:none;width:16px;height:16px;border:2px solid var(--torch);border-radius:4px;margin-top:3px}
+.roles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+@media (max-width:720px){.roles{grid-template-columns:1fr}}
+.role{border:1px solid var(--line);border-radius:12px;padding:14px;display:grid;gap:8px;align-content:start;background:var(--bg)}
+.title{font:600 13px/1.3 var(--body);color:var(--torch)}
+.role ul{font-size:14px}
+.tag{display:inline-block;font:600 11px/1 var(--body);padding:5px 8px;border-radius:999px;background:var(--torch-soft);color:var(--torch);justify-self:start}
+blockquote{margin:0;padding:12px 14px;border-left:3px solid var(--torch);background:var(--torch-soft);border-radius:0 10px 10px 0;font-size:15px}
+blockquote + blockquote{margin-top:10px}
+.qlabel{font:600 12px/1 var(--body);color:var(--muted);margin-bottom:6px;display:block}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+@media (max-width:720px){.grid2{grid-template-columns:1fr}}
+.steps{display:grid;gap:8px}
+.step{display:grid;grid-template-columns:110px 1fr;gap:10px;font-size:14px}
+.step b{color:var(--navy)}
+@media (max-width:480px){.step{grid-template-columns:1fr;gap:2px}}
+ol{margin:0;padding-left:20px;display:grid;gap:6px}
+.note{font-size:13px;color:var(--muted)}
+.good{background:var(--green-soft);border-color:transparent}
+.good h2{color:var(--green)}
+a{color:var(--torch)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="eyebrow">Torchnotes · Spring 2027</div>
+    <h1>Torchnotes Team</h1>
+    <div class="meta">Brooks Nelson · Chris Wessels · Reid Thompson. Who owns what this spring, and how we work together while Brooks is in Granada.</div>
+  </header>
+
+  <section class="good">
+    <h2>Biggest things to focus on right now</h2>
+    <div class="steps">
+      <div class="step"><b>1 · AIB first</b><span>Get Torchnotes into the AI in Business Club (Brendan wants it running over winter break) and work out how to get members to actually use it.</span></div>
+      <div class="step"><b>2 · School compliance</b><span>Make sure everything follows UT's rules. Find out whether privacy rules differ for a student club versus a school program like Business Fellows, and confirm that a club on its own is fine.</span></div>
+      <div class="step"><b>3 · Member adoption</b><span>The other core focus, alongside compliance: recap habits, sponsor-funded drawings and usage points (details below).</span></div>
+    </div>
+  </section>
+
+  <section class="good">
+    <h2>Getting members to actually use it</h2>
+    <p style="margin:0 0 10px">A write-up nobody opens does nothing for a club. Reid owns this; Chris and Brooks help.</p>
+    <ul>
+      <li><b>Make it part of the routine:</b> club leaders post the recap link in the group chat after every meeting ("missed it? here's the 2-minute version").</li>
+      <li><b>Make it worth opening:</b> each recap leads with the speaker's best advice and one thing to try this week.</li>
+      <li><b>Small rewards from local sponsors:</b> a monthly gift-card drawing among members who read the recaps, paid for by local Knoxville businesses that want exposure. They get listed as sponsors on our site; even $100–200 covers a semester of drawings. Chris checks that this is allowed before we ask anyone.</li>
+      <li><b>Tie it to the club:</b> if AIB tracks points or attendance, ask whether reading a recap can count.</li>
+      <li><b>Points for real use:</b> members earn one entry for each day they actually use Torchnotes (read a recap or ask a question), plus one for reading each new recap within a week of the meeting. More use means more entries in an end-of-year drawing, and binge-reading in one day still counts as one day. Leaders see how many members are using it; names are used only to pick winners.</li>
+      <li><b>Or the club runs it:</b> if a club already does a raffle or has budget left over, pitch them on using Torchnotes points to decide entries, since it is a real measure of engagement.</li>
+      <li><b>For Chris:</b> Tennessee limits who can run raffles. Find out whether we can run a free drawing ourselves, or whether it has to be the club's own raffle, and what rules apply either way.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Roles</h2>
+    <div class="roles">
+      <div class="role">
+        <h3>Brooks Nelson</h3><div class="title">Founder</div>
+        <ul><li>Builds the product, with help from Chris and Reid</li><li>Onboards each club remotely: account setup and a video walkthrough with club leaders</li><li>Email outreach and the follow-ups after every pitch</li><li>Reaches out to people he already knows, starting with Brendan at AIB</li><li>Runs operations from Granada and sets direction with the team's input</li></ul>
+      </div>
+      <div class="role">
+        <h3>Reid Thompson</h3><div class="title">Head of Growth &amp; Product</div>
+        <span class="tag">Co-presents · the wow</span>
+        <ul><li>Campus outreach: first contact, scheduling, thank-yous, landing the deal</li><li>Opens pitches with the demo video and shows the product live</li><li>Sits in on club meetings early on and reviews what members say about the product</li><li>Owns getting members to actually use it: recap habits, rewards, tracking</li><li>Prototypes features clubs ask for, then he and Brooks review and ship them together</li></ul>
+      </div>
+      <div class="role">
+        <h3>Chris Wessels</h3><div class="title">Head of Operations &amp; Partnerships</div>
+        <span class="tag">Co-presents · the how</span>
+        <ul><li>Customer trust: checks in with live clubs and shares accuracy fixes and site updates</li><li>In pitches, explains how it works and why it can be trusted</li><li>Leads Business Fellows, talks with UT and bigger partners, and funding</li><li>Researches what keeps us legal and school-approved, using his dad's legal subscription</li><li>Helps build the product</li></ul>
+      </div>
+    </div>
+    <p class="note">Reid and Chris visit student orgs together, and all three of us help build.</p>
+  </section>
+
+  <section>
+    <h2>How we pitch</h2>
+    <div class="steps">
+      <div class="step"><b>The wow · Reid</b><span>Open strong, play the demo, and show what Torchnotes can do for their club.</span></div>
+      <div class="step"><b>The how · Chris</b><span>Walk them through how it works and why they can trust it: where recordings go, how club leaders approve every write-up, how each quote is checked against the meeting.</span></div>
+      <div class="step"><b>Before</b><span>Reid reaches out, schedules the meeting and handles the thank-yous after.</span></div>
+      <div class="step"><b>After</b><span>Reid lands the deal in person, and Brooks onboards the club remotely. From then on Chris is their trust contact: how it is working, what could be better, and any accuracy or site updates. Reid and Chris visit student orgs together; Chris leads Business Fellows.</span></div>
+    </div>
+  </section>
+
+  <div class="grid2">
+    <section>
+      <h2>Reid's first steps</h2>
+      <div class="steps">
+        <div class="step"><b>Before Jan</b><span>Use Torchnotes on 2–3 of your own meetings, build a 2-minute pitch, and join the AIB meeting with Brendan that Brooks sets up.</span></div>
+        <div class="step"><b>Every week</b><span>Reach out to clubs on campus, schedule meetings, thank people in person, test new features, share what users ask for.</span></div>
+        <div class="step"><b>By spring break</b><span>AIB live, 2–3 more clubs pitched, a ranked list of what to build next.</span></div>
+      </div>
+    </section>
+    <section>
+      <h2>Chris's first steps</h2>
+      <div class="steps">
+        <div class="step"><b>First</b><span>The school path, plus recording consent before AIB's first recording.</span></div>
+        <div class="step"><b>Spring</b><span>A Business Fellows plan built on that answer, who at UT could adopt it, Anderson Center funding.</span></div>
+        <div class="step"><b>Ongoing</b><span>Check in with live clubs on how Torchnotes is working, share accuracy fixes and site updates, terms for every agreement and answers to privacy questions.</span></div>
+      </div>
+    </section>
+  </div>
+
+  <section>
+    <h2>How we work</h2>
+    <ul>
+      <li><b>Contact log:</b> everyone we talk to about Torchnotes goes in the shared contact log the same day.</li>
+      <li><b>Record our meetings:</b> ask first, every time: "We use our own product in every meeting. You'll get the notes after." If anyone says no, don't record.</li>
+      <li><b>Stay in sync:</b> one group chat and a weekly check-in at a time that works with Granada (6 hours ahead).</li>
+      <li><b>Legal calls:</b> we research together, and anything we sign gets a look from UT Student Legal Services.</li>
+    </ul>
+  </section>
+</div>
+</body>
+</html>
