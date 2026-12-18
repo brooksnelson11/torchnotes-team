@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Torchnotes x AIB: Meeting Script</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap">
+<style>
+/* Layout: one readable column; role cards in a row that stacks on phones; quotes as call-out blocks. */
+:root{
+  --bg:#f6f4f1; --panel:#ffffff; --fg:#1c2330; --muted:#5d6675; --line:#e3ded7;
+  --torch:#e2601b; --torch-soft:#fde9dc; --navy:#1e2a3a; --green:#2f7a4b; --green-soft:#e2f2e7;
+  --display:"Space Grotesk",system-ui,sans-serif; --body:"Inter",system-ui,sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#12161d; --panel:#1a2029; --fg:#e8eaee; --muted:#a2aab7; --line:#2b323d;
+  --torch:#ff8a4a; --torch-soft:#3a2418; --navy:#cfd8e6; --green:#6cc38f; --green-soft:#183326; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#12161d; --panel:#1a2029; --fg:#e8eaee; --muted:#a2aab7; --line:#2b323d;
+  --torch:#ff8a4a; --torch-soft:#3a2418; --navy:#cfd8e6; --green:#6cc38f; --green-soft:#183326; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--fg);font:15px/1.55 var(--body);margin:0}
+.wrap{max-width:860px;margin:0 auto;padding-block:28px 56px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:grid;gap:22px}
+h1,h2,h3{font-family:var(--display);color:var(--navy);margin:0;text-wrap:balance}
+h1{font-size:30px;letter-spacing:-.01em}
+h2{font-size:19px;margin-bottom:10px}
+h3{font-size:16px}
+.meta{color:var(--muted);margin-top:4px}
+.eyebrow{font:600 11px/1 var(--body);letter-spacing:.12em;text-transform:uppercase;color:var(--torch)}
+section{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 20px}
+ul{margin:0;padding-left:18px;display:grid;gap:6px}
+li{min-width:0}
+.check{list-style:none;padding:0}
+.check li{display:flex;gap:10px;align-items:flex-start}
+.box{flex:none;width:16px;height:16px;border:2px solid var(--torch);border-radius:4px;margin-top:3px}
+.roles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+@media (max-width:720px){.roles{grid-template-columns:1fr}}
+.role{border:1px solid var(--line);border-radius:12px;padding:14px;display:grid;gap:8px;align-content:start;background:var(--bg)}
+.title{font:600 13px/1.3 var(--body);color:var(--torch)}
+.role ul{font-size:14px}
+.tag{display:inline-block;font:600 11px/1 var(--body);padding:5px 8px;border-radius:999px;background:var(--torch-soft);color:var(--torch);justify-self:start}
+blockquote{margin:0;padding:12px 14px;border-left:3px solid var(--torch);background:var(--torch-soft);border-radius:0 10px 10px 0;font-size:15px}
+blockquote + blockquote{margin-top:10px}
+.qlabel{font:600 12px/1 var(--body);color:var(--muted);margin-bottom:6px;display:block}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+@media (max-width:720px){.grid2{grid-template-columns:1fr}}
+.steps{display:grid;gap:8px}
+.step{display:grid;grid-template-columns:110px 1fr;gap:10px;font-size:14px}
+.step b{color:var(--navy)}
+@media (max-width:480px){.step{grid-template-columns:1fr;gap:2px}}
+ol{margin:0;padding-left:20px;display:grid;gap:6px}
+.note{font-size:13px;color:var(--muted)}
+.good{background:var(--green-soft);border-color:transparent}
+.good h2{color:var(--green)}
+a{color:var(--torch)}
+</style><style>
+.who{display:inline-block;font:600 11px/1 var(--body);padding:4px 7px;border-radius:999px;margin-right:6px;vertical-align:1px}
+.b{background:var(--torch-soft);color:var(--torch)}
+.r{background:var(--green-soft);color:var(--green)}
+.num{list-style:none;padding:0;display:grid;gap:10px;counter-reset:q}
+.num li{counter-increment:q;display:grid;grid-template-columns:26px 1fr;gap:8px}
+.num li::before{content:counter(q);font:600 13px/24px var(--display);width:24px;height:24px;border-radius:50%;background:var(--torch-soft);color:var(--torch);text-align:center}
+.sub{color:var(--muted);font-size:14px;display:block;margin-top:2px}
+</style>
+</head><body><main class="wrap">
+<header>
+<div class="eyebrow">Torchnotes x AI in Business · Fri Dec 18 · 7 PM ET</div>
+<h1>Meeting script</h1>
+<p class="meta">Brendan has seen Torchnotes and judged the win. Tonight is how we get AIB running on it. Tags show who covers what.</p>
+</header>
+
+<section class="good">
+<h2>Open</h2>
+<p style="margin:0"><span class="who b">Brooks</span>"Thanks for making time. You've seen what Torchnotes does, so tonight we want to walk through how we'd get AIB set up, then hear what you think."</p>
+</section>
+
+<section>
+<h2>The plan</h2>
+<div class="steps">
+<div class="step"><b>Over break</b><span><span class="who b">Brooks</span>I set up AIB's private space and every officer account, then send a short video walkthrough so nobody has to remember all of it.</span></div>
+<div class="step"><b>First spring meeting</b><span><span class="who b">Brooks</span>An officer records it, and Brendan can run the whole thing live with everyone watching.</span></div>
+<div class="step"><b>First few meetings</b><span><span class="who r">Reid</span>I sit in on the first couple meetings and ask members what they liked, what they didn't, and whether it caught everything.</span></div>
+<div class="step"><b>Fixes</b><span><span class="who b">Brooks</span>Reid and I build together and keep fixing right away. Anything you ask for goes on deck to build immediately.</span></div>
+<div class="step"><b>After that</b><span><span class="who b">Brooks</span>We keep checking in with you on what's working.</span></div>
+</div>
+</section>
+
+<section>
+<h2>Free, and it works both ways</h2>
+<ul>
+<li><span class="who b">Brooks</span>AIB gets Torchnotes <b>free</b>.</li>
+<li><span class="who r">Reid</span>AIB becomes our <b>test club</b>. You get early access to every new feature, and members tell us what works. That feedback is what makes it better.</li>
+<li><span class="who r">Reid</span>When I demo Torchnotes for other clubs, I'd like to bring them to an AIB meeting to see it running live. That helps us, and it gets AIB in front of more people.</li>
+</ul>
+</section>
+
+<section>
+<h2>Questions for them</h2>
+<ol class="num">
+<li><span><b>When is the first spring meeting?</b><span class="sub">Probably in person.</span></span></li>
+<li><span><b>What's each officer's role?</b><span class="sub">So the right to-dos go to the right person. Who records and approves is their call.</span></span></li>
+<li><span><b>Where should recaps go: GroupMe, email, or both?</b><span class="sub">AIB already has a GroupMe; they can add Brooks. Tell them we're working on a GroupMe button: press it and the recap posts to the chat. In progress, no promises.</span></span></li>
+<li><span><b>Can reading recaps count toward points or attendance?</b></span></li>
+<li><span><b>How do you feel about a sponsor or a raffle?</b><span class="sub">A local business puts up gift cards, rewarding members for what they've learned from past speakers, maybe with trivia. <span class="who r">Reid</span>This gets people using it, and members learn more about AIB itself.</span></span></li>
+</ol>
+</section>
+
+<section>
+<h2>Leave with</h2>
+<ul class="check">
+<li><span class="box"></span><span>First spring meeting date</span></li>
+<li><span class="box"></span><span>Each officer's role</span></li>
+<li><span class="box"></span><span>Brooks added to the AIB GroupMe</span></li>
+<li><span class="box"></span><span>Their take on points and a sponsor or raffle</span></li>
+</ul>
+</section>
+</main></body></html>
